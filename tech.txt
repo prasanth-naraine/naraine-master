@@ -2,11 +2,94 @@
 Networking
 ----------
 
-OSI Model? Open Systems Interconnections    
+OSI Model? Open Systems Interconnection Model 
+7 OSI Model Layers
+A PS TN DP 
+
+Application - 7th - HTTP/S, FTP, DNS, SSH, Telnet, IMAP, POP3, SMTP, DHCP, WebSockets
+Presentation - 6th - SSL, TLS/SSL, JSON, XML, JPEG/PNG
+Session - OAuth Flow, JWT, Session Tokens | NetBIOS, RPC
+Transport - TCP, UDP, SCTP
+Network - IP, ARP, ICMP
+DataLink - 2nd - 
+Physical - 1st - send raw bits over cables - USB, Bluetooth, WiFi, Cables[cat 6 Ethernet/ FOC], Hubs, Repeaters
+
+Ethernet? Physical Wired Connection between devices
+Wifi? Wireless Fidelity - Radio waves to transmit data
+MAC address?  Media Access Control - Unique for each device in the globe
+Switch? Connect multiple devices in the same network
+IP address? Internet Protocol - we can access other devices in different network
+Tip - Each NIC [Network Interface Card] of ethernet, Wifi, Bluetooth has separate MAC address | But our laptop changes its IP address according to the ISP connected whereas your MAC remains unchanged
+Static IP - manually assigning the IP
+DHCP - Dynamic Host configuration Protocol - Automatically provides an IP Address to each devices
+Subnet - Defines the size of your local network - A, B, C classes for standard usage | D & E classes for special uses
+Router - Connects different network together - Act like a multi-language translator can Transfer data across different language 
+Default Gateway - Same network communicate directly, different network send it to the gateway | No default gateway, no internet access
+Routes - 
+Static Routing - For smaller company
+OSPF [Open Shortest path First] - Routing Protocol - Large network inside a single company
+BGP - Border Gateway Protocol - The protocol that makes the internet - companies to companies
+ping - Packet Internet Groper - ICMP echo request - 
+TCP - Transmission Control Protocol - Safe & Slow - 3 way Handshake & send data - if a packet is lost, it send again - File transfers - reliability
+UDP - User DataGram Protocol - Faster - If a packet is lost, its lost forever - Live streaming, gaming - No confirmation - Speed
+Ports - A pc can do file transfer & video call at the same time - How it is possible - reason is ports - Port is a number that tell the device which Application should handle the data 
+IP gets you the right device & Port gets you to right application inside the device
+Firewall - Control what traffic is allowed in & out of the network - It can block specific ports, IPs & type of traffics - we can add Firewall Rules
+TLS - Transport Layer Security - A hacker can sit in between the authorized user & remote server - all data transferred in plain text - It encrypt the data before sharing - hard to decrypt - Modern & successor to SSL
+SSL - Secure Socket Layer - Outdated & deprecated 
+TLS is for one connection secure, VPN for everything to be secured
+VPN - Virtual Private Network - Encrypted tunnel from you to server
+DNS -  Domain Name System - To visit a site we don't type a ip address - contact analogy - It translate ip address to domain name
+TCP is to send data, TLS to encrypt the data - now we are missing data 
+HTTP - Its way our browser req & receive web traffic
+HTTP + TLS = HTTPS - same http but data are Encrypted
+Load Balancer - Sits in front of multiple server act as a distributor - Avoid overloading & keep the service running.
+
+DDoS - Distributed Denial of Service - hitting a server from multiple fake source, making it unavailable to the real users
+
+VPN workflow
+Our device connected to a VPN client -> VPN client creates an established tunnel to VPN server before data leaving the device -> ISP Internet Service Provider [Modem or router connected] ISP knows something is going through but don't know what exactly it is -> VPN server, From there its request the internet -> same way back to the device with response
+Privacy, Security 
+VPN connection doesn't make you anonymous or invisible online. Its like package parcel, nobody knows what inside - but can see something is carried away  
+Proton VPN is safe 
+
+5 Firewall Rules
+- Deny all by default, only allow what is needed
+- Log everything you block 
+- Limit ICMP Traffic 
 
 z scaler ? Cloud Security | Securely Access Internet, SaaS & private Applications
 Palo Alto ? 
 prisma ? 
+
+Hub - Layer 1 Device - Broadcast to all port when receives a signal - Obsolete Today
+Switch - Layer 2 Device - Access MAC address - Limited to same network machines
+Router - Layer 3 Device - Access IP address - Can access any one across the globe connected to internet
+
+Modem vs Router 
+Modem brings internet from ISP to home - Equality
+Router act as a brain to push across devices & - Equity
+ONT - Optical Network Terminal - Converts Light Signals from FOC into Signals
+FOC [optical signal or light pulses] -> ONT [converts light pulses into electrical signals] -> Modem [] -> Router 
+
+Switch Types? 
+- Unmanageable Switch - Plug&Play - No configuration - Act as a extender
+- Manager Switch - VLAN, QoS
+- Smart Switch - Web managed
+- StackAble Switch - Multiple Units as one
+- PoE Switch - Power + Data
+- Layer 3 Switch - Inter VLAN routing
+- Layer 2 Switch - MAC based switching
+
+Protocol - Port Number - Transport Protocol - Why?
+FTP - File Transfer Protocol - 20 for data - 21 for control - TCP -
+HTTP - Hypertext Transfer Protocol - 80 - TCP - Web Traffic
+SSH - Secure Shell - 22 - TCP - secure remote login - SFTP - Secure FTP - Secure File Transfer over ssh
+Telnet - 23 - Terminal Network - Remote Login unencrypted - Replaced by ssh in 1995 
+DNS - Domain Name System - 53 - TCP/UDP - Domain Name Resolution
+DHCP - Dynamic Host configuration Protol - Server 67 - Client 68 - UDP - Assign IP for server - Receives IP address for client 
+IMAP - Internet Message Access Protocol - 143 - Email Retrieving - 993 new port number
+HTTPS - Hypertext Transfer Protocol Secure - 443 - TCP - Secure Web Traffic
 
 Bytes Sizes
 [PEZY]
@@ -31,6 +114,27 @@ USB-B?
 USB-C? Newer & smaller size | Symmetrical | 24 pins | 5/9/15/20 volts range in type c cable | 
 
 
+------------------------------------
+Linux
+-----
+
+pwd - present working directory
+cd - change directory 
+cd /path - to go there | cd in any folder to move back to home folder
+
+ls - list all files & folder
+ls -a - list all visible & hidden files & folder
+ls -l - list all visible files & folder in a long format all information like permission, owners, updated date & time, hard-soft links
+
+unzip a file - unzip something.zip
+unzip all files ending .zip - unzip '*.zip' 
+unzip all files ending .zip with overrides copies - unzip -o '*.zip'
+
+Proton VPN
+wget https://repo.protonvpn.com/debian/dists/stable/main/binary-all/protonvpn-stable-release_1.0.10_all.deb
+sudo dpkg -i ./protonvpn-stable-release_1.0.10_all.deb && sudo apt update
+sudo apt install proton-vpn-gnome-desktop
+sudo apt update & upgrade -y
 
 
 ------------------------------------
