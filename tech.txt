@@ -2,6 +2,33 @@
 Networking
 ----------
 
+CISCO - Company name is Linked with Golden gate bridge located in San Francisco
+American MNC in Technology & Top vendor in Networking
+CCNA exam is a standard exam to Enter MNC in networking domain - act as a 70% knowledge assurance in the field
+Cisco produces enterprise level switches, routers, firewalls - they act as apple in mobile industry
+Other players in the market - HPE [Hewlett packard], Huawei, Nvidia
+HP vs HPE - Both are different Companies split up in 2015
+
+CCNA is a level 1 engineer - associate
+CCNP is a level 2 engineer - professional
+CCIE is a level 3 engineer - internet expert
+
+CCNA exam fees - 32K | 300$ + gst 18%
+CCNA exam name - 200-301 CCNA
+Duration - 2hrs
+MCQ, Simulations, Drag-Drop, Labs online
+Global Certificate validity - 3 years
+
+We can write directly ccnp without clearing ccna.
+ccnp has two exams - core & concentration exams - costing you 700$ + 18% gst 
+
+CCNA syllabus?
+• Network Fundamentals (20%): Network components, architectures, cabling, TCP/UDP, IPv4 subnetting, IPv6, wireless, virtualization.
+• Network Access (20%): VLANs, 802.1Q trunking, inter-VLAN routing, CDP/LLDP, EtherChannel, Rapid STP, WLAN setup.
+• IP Connectivity & Services (35%): Routing tables, static routes, single-area OSPFv2, HSRP, NAT/PAT, NTP, DHCP, DNS, SNMP, Syslog, QoS, SSH.
+• Security Fundamentals (15%): Threat mitigation, AAA, password policies, MFA, IPsec VPNs, ACLs, Layer 2 security, WPA2/WPA3.
+• Automation & Programmability (10%): SDN, controller-based networking, APIs, AI/ML in networking, REST, JSON, Ansible, Terraform.
+
 OSI Model? Open Systems Interconnection Model 
 7 OSI Model Layers
 A PS TN DP 
@@ -136,6 +163,10 @@ sudo dpkg -i ./protonvpn-stable-release_1.0.10_all.deb && sudo apt update
 sudo apt install proton-vpn-gnome-desktop
 sudo apt update & upgrade -y
 
+------------------------------------
+Python
+------
+
 
 ------------------------------------
 Javascript
@@ -157,3 +188,19 @@ Typescript
 API
 ---
 
+------------------------------------
+Indian Laws
+------------
+
+
+
+------------------------------------
+MBBS 
+------
+
+
+
+
+------------------------------------
+Chartered Accountant
+---------------------
